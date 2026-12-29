@@ -1,0 +1,11 @@
+/course_paper/results.json
+/course_paper/tables/*.csv
+/course_paper/__pycache__/
+/course_paper/*.aux
+/course_paper/*.fdb_latexmk
+/course_paper/*.fls
+/course_paper/*.log
+/course_paper/*.out
+/course_paper/*.synctex.gz
+/course_paper/*.toc
+/course_paper/*.xdv

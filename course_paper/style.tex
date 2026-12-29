@@ -1,0 +1,72 @@
+% 版式参照《时间序列分析》课程论文。
+\usepackage[top=30mm,bottom=25mm,left=30mm,right=25mm,
+  headheight=14pt,headsep=10.8mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,array,tabularx,longtable,graphicx,adjustbox,caption,float,placeins}
+\usepackage{fancyhdr,enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{microtype}
+\urlstyle{same}
+
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}[AutoFakeBold=2.5,ItalicFont=KaiTi]}{}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.25}
+\setlist{nosep,leftmargin=2em}
+\setlength{\textfloatsep}{8pt plus 3pt minus 2pt}
+\setlength{\floatsep}{8pt plus 3pt minus 2pt}
+\setlength{\intextsep}{8pt plus 3pt minus 2pt}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.83}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.75}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{8pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\raggedbottom
+\renewcommand{\arraystretch}{1.12}
+\ctexset{
+  section={format=\centering\bfseries\zihao{3},
+    beforeskip=.5\baselineskip,afterskip=.5\baselineskip},
+  subsection={format=\bfseries\zihao{4},
+    beforeskip=.5\baselineskip,afterskip=.25\baselineskip}
+}
+\newcommand{\coursename}{统计数据分析理论与方法}
+\newcommand{\papertitle}{中国大陆笔记本电脑新品配置分层与首发定价研究}
+\newcommand{\papersubtitle}{基于2022—2026年93条SKU报价记录的多元统计分析}
+\fancypagestyle{coursepaper}{%
+  \fancyhf{}
+  \fancyhead[C]{\songti\zihao{-5}《\coursename》课程论文}
+  \fancyfoot[C]{\rmfamily\zihao{5}\thepage}
+  \renewcommand{\headrulewidth}{0.4pt}}
+\pagestyle{coursepaper}
+\fancypagestyle{plain}[coursepaper]{}
+\numberwithin{equation}{section}
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\DeclareCaptionFont{bfucaption}{\zihao{-5}\bfseries\linespread{1}\selectfont}
+\captionsetup{font=bfucaption,labelsep=space,skip=4pt,
+  justification=centering,singlelinecheck=false}
+\newcommand{\papertable}[1]{%
+  {\zihao{5}\linespread{1}\selectfont
+  \begin{adjustbox}{max width=\linewidth}\input{tables/#1.tex}\end{adjustbox}\par}}
+\newcommand{\smallnote}[1]{%
+  \par\smallskip{\raggedright\songti\zihao{-5}注：#1\par}}
+\newcommand{\supercite}[1]{\textsuperscript{\cite{#1}}}
+\makeatletter
+\renewenvironment{thebibliography}[1]
+  {\section*{\refname}\phantomsection\addcontentsline{toc}{section}{\refname}%
+   \zihao{5}\begin{list}{\@biblabel{\arabic{enumiv}}}{%
+    \settowidth\labelwidth{\@biblabel{#1}}%
+    \setlength\leftmargin{\dimexpr\labelwidth+\labelsep\relax}%
+    \setlength\itemsep{2pt}\setlength\parsep{0pt}\usecounter{enumiv}}%
+   \sloppy\clubpenalty4000\widowpenalty4000\relax}
+  {\end{list}}
+\makeatother
+\setcounter{tocdepth}{2}
+\hypersetup{pdftitle={\papertitle\papersubtitle},pdfsubject={\coursename 课程论文}}
