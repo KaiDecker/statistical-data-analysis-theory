@@ -1,6 +1,6 @@
-# Statistical Data Analysis Theory and Methods
+# Theory and Methods of Statistical Data Analysis
 
-Student-prepared materials for **Statistical Data Analysis Theory and Methods** at Beijing Forestry University. The repository contains a Chinese-language course paper with an English abstract, the data and code behind its results, and chapter-by-chapter review materials in Chinese.
+Student-prepared materials for **Theory and Methods of Statistical Data Analysis** at Beijing Forestry University. The repository contains a Chinese-language course paper with an English abstract, the data and code behind its results, and chapter-by-chapter review materials in Chinese.
 
 ## Read the materials
 
